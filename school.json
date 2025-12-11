@@ -1,0 +1,262 @@
+{
+    "A": [
+      {
+        "className": "Physical Education",
+        "teacher": "Mrs.Hastings",
+        "roomNumber": "GYM",
+        "period": 1,
+        "subjectArea": "Physical Education"
+      },
+      {
+        "className": "AP Physics 2",
+        "teacher": "Mr.Reardon",
+        "roomNumber": "G202",
+        "period": 2,
+        "subjectArea": "Science"
+      },
+      {
+        "className": "Honors NJIT IS219 Advanced Website Development W",
+        "teacher": "Mrs.Herbert",
+        "roomNumber": "B114",
+        "period": 3,
+        "subjectArea": "Computer Science"
+      },
+      {
+        "className": "Lab Forensic Science",
+        "teacher": "Mrs.Nolan",
+        "roomNumber": "E208",
+        "period": 5,
+        "subjectArea": "Science"
+      },
+      {
+        "className": "Leadership in Action",
+        "teacher": "Mr.Leahy",
+        "roomNumber": "G101",
+        "period": 6,
+        "subjectArea": "English"
+      }
+    ],
+    "B": [
+      {
+        "className": "BCC ENG121 The Writing Process",
+        "teacher": "Mrs.Lomovsky",
+        "roomNumber": "E107",
+        "period": 4,
+        "subjectArea": "English"
+      },
+      {
+        "className": "Physical Education",
+        "teacher": "Mrs.Hastings",
+        "roomNumber": "GYM",
+        "period": 1,
+        "subjectArea": "Physical Education"
+      },
+      {
+        "className": "AP Physics 2",
+        "teacher": "Mr.Reardon",
+        "roomNumber": "G202",
+        "period": 2,
+        "subjectArea": "Science"
+      },
+      {
+        "className": "AP Calculus AB",
+        "teacher": "Mr. Drummond",
+        "roomNumber": "D219",
+        "period": 7,
+        "subjectArea": "Mathematics"
+      },
+      {
+        "className": "Lab Forensic Science",
+        "teacher": "Mrs.Nolan",
+        "roomNumber": "E208",
+        "period": 5,
+        "subjectArea": "Science"
+      }
+    ],
+    "C": [
+      {
+        "className": "Honors NJIT IS219 Advanced Website Development W",
+        "teacher": "Mrs.Herbert",
+        "roomNumber": "B114",
+        "period": 3,
+        "subjectArea": "Computer Science"
+      },
+      {
+        "className": "BCC ENG121 The Writing Process",
+        "teacher": "Mrs.Lomovsky",
+        "roomNumber": "E107",
+        "period": 4,
+        "subjectArea": "English"
+      },
+      {
+        "className": "Physical Education",
+        "teacher": "Mrs.Hastings",
+        "roomNumber": "GYM",
+        "period": 1,
+        "subjectArea": "Physical Education"
+      },
+      {
+        "className": "Leadership in Action",
+        "teacher": "Mr.Leahy",
+        "roomNumber": "G101",
+        "period": 6,
+        "subjectArea": "English"
+      },
+      {
+        "className": "AP Calculus AB",
+        "teacher": "Mr. Drummond",
+        "roomNumber": "D219",
+        "period": 7,
+        "subjectArea": "Mathematics"
+      }
+    ],
+    "D": [
+      {
+        "className": "AP Physics 2",
+        "teacher": "Mr.Reardon",
+        "roomNumber": "G202",
+        "period": 2,
+        "subjectArea": "Science"
+      },
+      {
+        "className": "Honors NJIT IS219 Advanced Website Development W",
+        "teacher": "Mrs.Herbert",
+        "roomNumber": "B114",
+        "period": 3,
+        "subjectArea": "Computer Science"
+      },
+      {
+        "className": "BCC ENG121 The Writing Process",
+        "teacher": "Mrs.Lomovsky",
+        "roomNumber": "E107",
+        "period": 4,
+        "subjectArea": "English"
+      },
+      {
+        "className": "Lab Forensic Science",
+        "teacher": "Mrs.Nolan",
+        "roomNumber": "E208",
+        "period": 5,
+        "subjectArea": "Science"
+      },
+      {
+        "className": "Leadership in Action",
+        "teacher": "Mr.Leahy",
+        "roomNumber": "G101",
+        "period": 6,
+        "subjectArea": "English"
+      }
+    ],
+    "E": [
+      {
+        "className": "Physical Education",
+        "teacher": "Mrs.Hastings",
+        "roomNumber": "GYM",
+        "period": 1,
+        "subjectArea": "Physical Education"
+      },
+      {
+        "className": "AP Physics 2",
+        "teacher": "Mr.Reardon",
+        "roomNumber": "G202",
+        "period": 2,
+        "subjectArea": "Science"
+      },
+      {
+        "className": "Honors NJIT IS219 Advanced Website Development W",
+        "teacher": "Mrs.Herbert",
+        "roomNumber": "B114",
+        "period": 3,
+        "subjectArea": "Computer Science"
+      },
+      {
+        "className": "AP Calculus AB",
+        "teacher": "Mr. Drummond",
+        "roomNumber": "D219",
+        "period": 7,
+        "subjectArea": "Mathematics"
+      },
+      {
+        "className": "Lab Forensic Science",
+        "teacher": "Mrs.Nolan",
+        "roomNumber": "E208",
+        "period": 5,
+        "subjectArea": "Science"
+      }
+    ],
+    "F": [
+      {
+        "className": "BCC ENG121 The Writing Process",
+        "teacher": "Mrs.Lomovsky",
+        "roomNumber": "E107",
+        "period": 4,
+        "subjectArea": "English"
+      },
+      {
+        "className": "Physical Education",
+        "teacher": "Mrs.Hastings",
+        "roomNumber": "GYM",
+        "period": 1,
+        "subjectArea": "Physical Education"
+      },
+      {
+        "className": "AP Physics 2",
+        "teacher": "Mr.Reardon",
+        "roomNumber": "G202",
+        "period": 2,
+        "subjectArea": "Science"
+      },
+      {
+        "className": "Leadership in Action",
+        "teacher": "Mr.Leahy",
+        "roomNumber": "G101",
+        "period": 6,
+        "subjectArea": "English"
+      },
+      {
+        "className": "AP Calculus AB",
+        "teacher": "Mr. Drummond",
+        "roomNumber": "D219",
+        "period": 7,
+        "subjectArea": "Mathematics"
+      }
+    ],
+    "G": [
+      {
+        "className": "Honors NJIT IS219 Advanced Website Development W",
+        "teacher": "Mrs.Herbert",
+        "roomNumber": "B114",
+        "period": 3,
+        "subjectArea": "Computer Science"
+      },
+      {
+        "className": "BCC ENG121 The Writing Process",
+        "teacher": "Mrs.Lomovsky",
+        "roomNumber": "E107",
+        "period": 4,
+        "subjectArea": "English"
+      },
+      {
+        "className": "AP Calculus AB",
+        "teacher": "Mr. Drummond",
+        "roomNumber": "D219",
+        "period": 7,
+        "subjectArea": "Mathematics"
+      },
+      {
+        "className": "Lab Forensic Science",
+        "teacher": "Mrs.Nolan",
+        "roomNumber": "E208",
+        "period": 5,
+        "subjectArea": "Science"
+      },
+      {
+        "className": "Leadership in Action",
+        "teacher": "Mr.Leahy",
+        "roomNumber": "G101",
+        "period": 6,
+        "subjectArea": "English"
+      }
+    ]
+  }
+  

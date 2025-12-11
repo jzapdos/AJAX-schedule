@@ -1,0 +1,33 @@
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+
+.card {
+    background-color: #1e1e1e !important;
+    border: 1px solid #333;
+    color: #e0e0e0;
+}
+
+
+select.form-select {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    border-color: #333;
+}
+select.form-select:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255,255,255,0.25);
+}
+
+
+.text-muted {
+    color: #b0b0b0 !important;
+}
+h1, h2, h3, h4, h5, h6, p {
+    color: #f5f5f5 !important;
+}
+
+a {
+    color: #80dfff;
+}
